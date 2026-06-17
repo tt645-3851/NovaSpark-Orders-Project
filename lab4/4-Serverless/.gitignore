@@ -1,0 +1,5 @@
+*.pyc
+venv/
+*.yaml
+*.md
+*.txt
